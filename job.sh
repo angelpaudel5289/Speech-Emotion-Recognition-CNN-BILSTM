@@ -14,4 +14,8 @@ conda activate local
 
 cd ~/Programming-Challenge-AngelP-JohnnyZ-EvanS
 export WANDB_MODE=disabled
-python train.py --data_dir Dataset --results_dir results --team_name "AngelP-JohnnyZ-EvanS"
+
+RUN_NAME=run_11
+
+python train.py --data_dir Dataset --results_dir results --team_name "AngelP-JohnnyZ-EvanS" --run_name $RUN_NAME
+python test.py --test_dir Dataset/test --results_dir results --team_name "AngelP-JohnnyZ-EvanS" --run_name $RUN_NAME

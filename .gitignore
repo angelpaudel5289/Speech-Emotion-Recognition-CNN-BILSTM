@@ -6,9 +6,3 @@ __pycache__/
 slurm-*.out
 getting started with osc+*/
 results/*/checkpoint.pt
-results/*/norm_stats.pt
-results/*/loss_curve.png
-results/*/confusion_matrix.png
-results/*/f1_bar_chart.png
-results/*/experiment_log.csv
-results/*/config_*.json
